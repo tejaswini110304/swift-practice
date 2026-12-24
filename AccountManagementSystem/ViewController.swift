@@ -20,7 +20,7 @@ class ViewController: UIViewController {
     func createHomeScreen() {
         // add Heading to home
         let heading = UILabel()
-        heading.text = "My Accounts"
+        heading.text = "My Accounts Anusha and Tejeswini"
         heading.font = .systemFont(ofSize: 28, weight: .bold)
         heading.frame = CGRect(x: 20, y: 100, width: 250, height: 50)
         view.addSubview(heading)
